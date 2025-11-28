@@ -1,0 +1,42 @@
+<section class="task">
+        <h2>Завдання:</h2>
+        <p>
+            Базовий клас: Телефон (поле: кількість функцій -k.)
+            Метод: Вартість: 40ln (k)
+            Нащадок: Мобільний (поле - модель)
+            Зміни в нащадках: Збільшити вартість в 3 рази.
+            і скільки днів залишилось до їх закінчення.
+        </p>
+        <form>
+            <fieldset>
+                <legend>Телефон</legend>
+                <label> К-сть ф-цій <input type="number" value="5" id="kPhone" min="1" placeholder="1" #k1> </label>
+                <div id="Price1"></div>
+            </fieldset>
+            <fieldset>
+                <legend>Мобільний Телефон</legend>
+                <label> К-сть ф-цій <input type="number" value="5" id="kMobile" min="1" placeholder="1" #k2> </label>
+                <label> Модель <input type="text" value="Samsung Galaxy S25" id="model" min="0" #model> </label>
+                <div id="Price2"></div>
+            </fieldset>
+        </form>
+
+
+        <button class="button" (click)="calcPhones(k1.value, k2.value, model.value)">
+          <span>Вивести результат</span>
+        </button>
+    </section> 
+    <section class="task">
+        <h2>Результати обрахунків</h2>
+        <div>
+            <div>
+                <h3>Телефон</h3>
+                <p>{{phone_show}}</p>
+            </div>
+            <div>
+                <h3>Мобільний телефон</h3>
+                <p>{{mobile_show}}</p>
+                <p>{{mobile_model}}</p>
+            </div>
+        </div>
+    </section>
