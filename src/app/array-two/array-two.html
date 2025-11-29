@@ -1,0 +1,32 @@
+<section class="task">
+  <div>
+      <h2>Завдання двовимірні масиви</h2>
+      <p>
+          Дано цілочисельний масив В [1..5, 1..5]. Знайти найменший елемент масиву
+          і повідомити його розташування щодо правої діагоналі.
+      </p> 
+  </div>
+
+  <div >
+      <button class="button" (click)="arrayTwo.getArray()">
+          <span>Згенерувати масив</span>
+      </button>
+
+      <button class="button" (click)="arrayTwo.find()">
+          <span>Розрахувати</span>
+      </button>
+  </div>
+</section>
+
+<section class="task">
+    <h2>Масив 5*5</h2>
+
+    <div >
+        <div *ngFor="let t of arrayTwo.a">
+            <span >{{ t }}</span>
+        </div>
+    </div>
+
+    <h2>Результат</h2>
+    <p>Мінімальний елемент розташуваний : <b>{{ arrayTwo.resul }}</b></p>
+</section>

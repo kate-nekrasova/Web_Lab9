@@ -1,0 +1,32 @@
+<section class="task">
+  <div>
+      <h2>Завдання одновимірні масиви</h2>
+      <p>
+          Дані про температуру повітря за декаду листопада зберігаються в масиві.
+          Визначити, скільки разів температура опускалася нижче -10 градусів.
+      </p> 
+  </div>
+
+  <div>
+      <button class="button" (click)="arrayOne.getArray()">
+          <span>Згенерувати масив</span>
+      </button>
+
+      <button class="button" (click)="arrayOne.minTemp()">
+          <span>Розрахувати</span>
+      </button>
+  </div>
+</section>
+
+<section class="task">
+    <h2>Одновимірний масив температур</h2>
+
+    <div>
+        <div *ngFor="let t of arrayOne.a">
+            <p>{{ t }}</p>
+        </div>
+    </div>
+
+    <h2 >Результат</h2>
+    <p>Кількість температур нижче –10: <b>{{ arrayOne.count }}</b></p>
+</section>

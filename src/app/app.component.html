@@ -1,4 +1,14 @@
 <app-header></app-header>
-<h1>Angular</h1>
-<app-class></app-class> 
-<router-outlet />
+<div class = "menu">
+    <a routerLink ="/class" routerActiveLink="active" ariaCurrentWhenActive="page" class="menu-link">
+        Класи
+    </a>
+    <a routerLink ="/array-one" routerActiveLink="active" ariaCurrentWhenActive="page" class="menu-link">
+        Одновимірний масив
+    </a>
+    <a routerLink ="/array-two" routerActiveLink="active" ariaCurrentWhenActive="page" class="menu-link">
+        Двовимірний масив
+    </a>
+</div>
+
+<router-outlet></router-outlet>
